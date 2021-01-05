@@ -1,1 +1,1 @@
-Here, we also present the modules of calculating the interface distribution function. 
+Here, we also present the modules of calculating the interface distribution function. You can see the details in IDF.py. 
