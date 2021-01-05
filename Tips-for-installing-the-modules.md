@@ -10,7 +10,7 @@ Before the user starts to import the modules, some necessary fundamental science
 * cPickle - 
 * lmfit - https://lmfit.github.io/lmfit-py/
 * itertools - 
-* pyfftw -
+* pyfftw - http://hgomersall.github.io/pyFFTW/
 * zlib -
 
 Maybe some more modules are mandatory, install the package please if some errors pop out. 
