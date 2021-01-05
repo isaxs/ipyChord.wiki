@@ -2,15 +2,15 @@ Here, we present how to install this package. You can simply download all the fi
 
 Before the user starts to import the modules, some necessary fundamental science package should be installed firstly. 
 
-numpy - http://www.numpy.org
-scipy - http://www.scipy.org
-matplotlib - http://matplotlib.sourceforge.net/
-fabio - http://sourceforge.net/projects/fable/files/fabio/
-Image - 
-cPickle - 
-lmfit - https://lmfit.github.io/lmfit-py/
-itertools - 
-pyfftw -
-zlib -
+* numpy - http://www.numpy.org
+* scipy - http://www.scipy.org
+* matplotlib - http://matplotlib.sourceforge.net/
+* fabio - http://sourceforge.net/projects/fable/files/fabio/
+* Image - 
+* cPickle - 
+* lmfit - https://lmfit.github.io/lmfit-py/
+* itertools - 
+* pyfftw -
+* zlib -
 
 Maybe some more modules are mandatory, install the package please if some errors pop out. 
