@@ -7,7 +7,9 @@ scipy - http://www.scipy.org
 matplotlib - http://matplotlib.sourceforge.net/
 fabio - http://sourceforge.net/projects/fable/files/fabio/
 Image - 
-cPickle -
-lmfit -
+cPickle - 
+lmfit - https://lmfit.github.io/lmfit-py/
+itertools - 
+pyfftw -
 
 Maybe some more modules are mandatory, install the package please if some errors pop out. 
