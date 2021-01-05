@@ -1,0 +1,1 @@
+Reading the raw pattern is referring to the package 'Harmonize' means the construction of a full 2D SAXS pattern which has no invalid pixels from small scattering vector to large scattering vector. Thus, we have to fill the intensity inside the beamstop region and extrapolate the intensity of apron for SAXS pattern until I(s)=0. 
