@@ -1,0 +1,1 @@
+If the detector is not normal to the beam, it can be calibrated using pyFAI. 
