@@ -1,1 +1,1 @@
-blabla
+Here, we have a module in which we show the algorithm to calculate the best position for the beam. The file name is nicepos.py. 
