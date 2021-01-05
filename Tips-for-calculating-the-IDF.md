@@ -10,4 +10,4 @@ The procedures to calculate the IDF.
 * Calculate the IDF -- f=idf(e,r=30)
 * Save the IDF -- curwrite(f,'IDF.dat')
 
-Here, only the main procedures are listed. The details is described in the IDF.py and the papers published by Ruland and Stribeck.  
+Here, only the main procedures are listed. The details are described in the IDF.py and the papers published by Ruland and Stribeck.  
