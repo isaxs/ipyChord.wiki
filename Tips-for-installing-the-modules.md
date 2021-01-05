@@ -11,5 +11,6 @@ cPickle -
 lmfit - https://lmfit.github.io/lmfit-py/
 itertools - 
 pyfftw -
+zlib -
 
 Maybe some more modules are mandatory, install the package please if some errors pop out. 
