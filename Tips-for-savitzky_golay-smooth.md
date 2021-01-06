@@ -1,0 +1,1 @@
+The file savitzky_golay.py includes the smoothing algorithm. For the details, you can refer to the paper https://pubs.acs.org/doi/abs/10.1021/ac00234a011. 
