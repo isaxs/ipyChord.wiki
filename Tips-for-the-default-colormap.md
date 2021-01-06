@@ -1,0 +1,1 @@
+The file lut05.dat defines the default colormap we use in this package. 
