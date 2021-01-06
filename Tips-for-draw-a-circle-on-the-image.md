@@ -1,0 +1,1 @@
+The file sf_circle is used to draw a circle on the image. This is very useful for mask. 
