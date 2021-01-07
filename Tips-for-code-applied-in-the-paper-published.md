@@ -1,0 +1,5 @@
+This package has been applied in several papers published in different journals. 
+The list of the papers published based on the code.
+* (1) Li, X.; Lu, Y.; Sun, Y.; Che, Y.; Men, Y. Analysis of Diffuse SAXS Intensity in the Vicinity of Zero Scattering Angle Reveals the Location of the Flexibilizer in Homopolypropylene Compounds. Ind. Eng. Chem. Res. 2017, 56 (30), 8535–8542. https://doi.org/10.1021/acs.iecr.7b01757.
+* (2) Li, X.; Lu, Y.; Wang, H.; Pöselt, E.; Eling, B.; Men, Y. Crystallization of Hard Segments in MDI/BD-Based Polyurethanes Deformed at Elevated Temperature and Their Dependence on the MDI/BD Content. Eur. Polym. J. 2017, 97, 423–436. https://doi.org/10.1016/j.eurpolymj.2017.10.014.
+* (3) Li, X.; Wang, H.; Xiong, B.; Pöselt, E.; Eling, B.; Men, Y. Destruction and Reorganization of Physically Cross-Linked Network of Thermoplastic Polyurethane Depending on Its Glass Transition Temperature. ACS Appl. Polym. Mater. 2019, 1 (11), 3074–3083. https://doi.org/10.1021/acsapm.9b00729.
